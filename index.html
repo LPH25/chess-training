@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chess training</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A daily chess training plan for beginners, with Lichess.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://lichess.org; base-uri 'none'; form-action 'self'">
+<meta name="theme-color" content="#17503d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+  <header>
+    <h1>Chess training</h1>
+    <nav aria-label="Pages"><a href="#today">Today</a><a href="#plan">Plan</a><a href="#progress">Progress</a><a href="#settings">Settings</a></nav>
+  </header>
+  <div id="hero"><h2>Setting up the board</h2></div>
+</div>
+<main id="main"></main>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
